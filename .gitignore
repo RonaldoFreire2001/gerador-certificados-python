@@ -1,0 +1,9 @@
+```text
+# Ignora planilhas com dados reais que possam ser colocadas na pasta
+dados.xlsx
+*.csv
+
+# Ignora o ambiente virtual Python
+.venv/
+venv/
+__pycache__/
